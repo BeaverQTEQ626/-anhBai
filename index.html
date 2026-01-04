@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
   <meta charset="UTF-8" />
-  <title>Game Đánh Bài - Arslie Edition</title>
+  <title>Game Đánh Bài - Đếm nút Edition</title>
   <style>
     body {
       font-family: Arial, sans-serif;
@@ -28,10 +28,10 @@
 <body>
 
   <h1>🃏 Game Đánh Bài</h1>
-  <p>Arslie vs Máy 🤖</p>
+  <p>Bạn vs Máy 🤖</p>
 
   <div>
-    <div class="card">Bài Arslie: <span id="playerCard">?</span></div>
+    <div class="card">Bài Bạn: <span id="playerCard">?</span></div>
     <div class="card">Bài Máy: <span id="botCard">?</span></div>
   </div>
 
@@ -52,7 +52,7 @@
       document.getElementById("botCard").innerText = bot;
 
       let result = "";
-      if (player > bot) result = "🔥 Arslie thắng!";
+      if (player > bot) result = "🔥 Bạn thắng!";
       else if (player < bot) result = "💀 Máy thắng!";
       else result = "🤝 Hòa rồi, rút lại đi!";
 
