@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Game Đánh Bài - Arslie Edition</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0b6623;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    button {
+      padding: 12px 20px;
+      font-size: 16px;
+      margin-top: 15px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+    }
+    .card {
+      font-size: 28px;
+      margin: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🃏 Game Đánh Bài</h1>
+  <p>Arslie vs Máy 🤖</p>
+
+  <div>
+    <div class="card">Bài Arslie: <span id="playerCard">?</span></div>
+    <div class="card">Bài Máy: <span id="botCard">?</span></div>
+  </div>
+
+  <button onclick="drawCard()">Rút bài!</button>
+
+  <h2 id="result"></h2>
+
+  <script>
+    function randomCard() {
+      return Math.floor(Math.random() * 13) + 1;
+    }
+
+    function drawCard() {
+      let player = randomCard();
+      let bot = randomCard();
+
+      document.getElementById("playerCard").innerText = player;
+      document.getElementById("botCard").innerText = bot;
+
+      let result = "";
+      if (player > bot) result = "🔥 Arslie thắng!";
+      else if (player < bot) result = "💀 Máy thắng!";
+      else result = "🤝 Hòa rồi, rút lại đi!";
+
+      document.getElementById("result").innerText = result;
+    }
+  </script>
+
+</body>
+    </html>
